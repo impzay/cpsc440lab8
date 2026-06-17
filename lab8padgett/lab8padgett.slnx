@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lab8padgett/lab8padgett.vcxproj" Id="9a2fd645-5d16-46b2-8579-d7f2689b644b" />
+</Solution>
